@@ -1,4 +1,5 @@
 # Reporting & Metrics Module
+#hello eppudi irukeenga...
 
 def calculate_completion_rate(tasks: list) -> float:
     if not tasks:

@@ -1,9 +1,10 @@
 # Application Configuration
 
-APP_NAME = "TaskFlow"
-VERSION = "1.0.0"
-ENVIRONMENT = "development"
-MAX_RETRIES = 3
-TIMEOUT_SECONDS = 15
-ENABLE_AUDIT_LOG = False
-API_RATE_LIMIT = 60
+APP_NAME = "TaskFlow Enterprise"
+VERSION = "1.2.0-collab"
+ENVIRONMENT = "staging"
+MAX_RETRIES = 5
+TIMEOUT_SECONDS = 30
+ENABLE_AUDIT_LOG = True
+API_RATE_LIMIT = 120
+WEBHOOK_URL = "https://hooks.taskflow.io/events"
